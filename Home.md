@@ -3,7 +3,7 @@ Welcome to the javascript-vipaccess wiki!
 javascript-vipaccess should work with any TOTP client, including software and hardware:
 
 
-TOTP Software Apps
+# TOTP Software Apps
 
 Google Authenticator App
 
@@ -15,7 +15,7 @@ https://play.google.com/store/apps/details?id=com.authy.authy
 
 
 
-TOTP Hardware
+# TOTP Hardware
 
 Yubikey Neo
 
@@ -26,6 +26,6 @@ A physical Yubikey Neo stores your secret keys safely off of your phone until ne
 I've been using Yubikey Neo for a year with gmail, github, Etrade, and Lastpass on my android phones, tablets, and windows workstations without a single issue. 
 
 
-U2F
+# U2F
 
 FYI, the most secure logins,  including google and github, dont use TOTP. They use the Neo's FIDO Alliance Universal 2nd Factor (U2F) protocol. The U2F secret key never leaves the Neo hardware. Neo supports both U2F and TOTP so it is the best safest single-solution that works across platforms, in my opinion.
